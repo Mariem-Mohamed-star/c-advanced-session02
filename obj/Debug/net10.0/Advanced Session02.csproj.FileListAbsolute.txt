@@ -1,0 +1,16 @@
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\Advanced Session02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\Advanced Session02.AssemblyInfoInputs.cache
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\Advanced Session02.AssemblyInfo.cs
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\Advanced Session02.csproj.CoreCompileInputs.cache
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\bin\Debug\net10.0\Advanced Session02.exe
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\bin\Debug\net10.0\Advanced Session02.deps.json
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\bin\Debug\net10.0\Advanced Session02.runtimeconfig.json
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\bin\Debug\net10.0\Advanced Session02.runtimeconfig.dev.json
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\bin\Debug\net10.0\Advanced Session02.dll
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\bin\Debug\net10.0\Advanced Session02.pdb
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\Advanced Session02.dll
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\refint\Advanced Session02.dll
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\Advanced Session02.pdb
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\Advanced Session02.genruntimeconfig.cache
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\ref\Advanced Session02.dll
+C:\Users\Mariem\source\repos\Advanced Session02\Advanced Session02\obj\Debug\net10.0\Advanced.2BBC6693.Up2Date
